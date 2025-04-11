@@ -5,12 +5,11 @@ Bienvenue sur le Wiki de la version Python de l'[API Tyradex](https://tyradex.ap
 ***
 
 # Comment l'utiliser
-## Instalation & Mise à jour
+## Installation & Mise à jour
 `pip install --upgrade Tyradex --upgrade`
 
 ## Utilisation de la version endpoint only
-__/!\\ Sous système windows, `python3` ne fonctionnera pas, veuillez utiliser la commande `py`__
-
+__/!\\ Sous système windows, `python3` ne fonctionnera pas, veuillez utiliser la commande `py`__  
 L'utilisation de la version endpoint est similaire à l'utilisation de l'API web.
 
 Si vous souhaitez accéder à `https://tyradex.app/api/v1/pokemon/248` il vous suffira de taper au choix :
