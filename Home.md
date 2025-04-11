@@ -13,7 +13,7 @@ The initial project, available on https://tyradex.app and also on Github on http
 Is this your first time using Tyradex?  
 Here are some tips for getting started with the API
 
-* Installing Tyradex
+* [Installing Tyradex](https://github.com/LassaInora/Tyradex/wiki/Installing-Tyradex)
 * Quickstart
 * Configure the API
 
