@@ -1,7 +1,7 @@
 This is the documentation for Tyradex on Python, a library to help create applications that use the original Tyradex API.
 
 # Prerequisites
-The API has not currently been tested for versions prior to 3.13, although it is expected to be compatible with Python 3.8 and later.
+The API has not currently been tested for versions prior to 3.13, although it is expected to be compatible with Python 3.8 and later.  
 Tyradex is not compatible with Python 2.
 
 # Installing
