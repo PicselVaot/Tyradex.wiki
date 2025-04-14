@@ -1,4 +1,4 @@
-# ![Emote Logo](https://raw.githubusercontent.com/LassaInora/Tyradex/refs/heads/main/assets/img/Emote.png) Welcome to Tyradex for Python
+# ![Emote Logo](https://raw.githubusercontent.com/LassaInora/Tyradex/refs/heads/main/assets/img/emote.png) Welcome to Tyradex for Python
 
 Tyradex for Python is an easy-to-use API based on the web version of Tyradex by [Yarkis](https://github.com/Yarkis01) and [Ashzuu](https://github.com/Ashzuu).  
 The initial project, available on https://tyradex.app and also on Github on https://github.com/TyradexTeam/Tyradex, is an API providing various information about Pokémon, ranging from their ID to their sprites, their types, etc...
